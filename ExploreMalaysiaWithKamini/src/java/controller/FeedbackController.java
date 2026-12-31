@@ -24,7 +24,7 @@ import java.util.List;
  * ReviewForm, WriteReviewForm, SubmitReviewForm.
  * Only completed tours that haven't been reviewed yet can be reviewed.
  */
-@WebServlet(name = "FeedbackController", urlPatterns = {"/ReviewForm", "/Reviews"})
+@WebServlet(name = "FeedbackController", urlPatterns = {"/ReviewForm", "/Reviews", "/reviews"})
 public class FeedbackController extends HttpServlet {
 
     private final FeedbackDA feedbackDA = new FeedbackDA();
